@@ -1,0 +1,230 @@
+/* ═══════════════════════════════════════════════════════════
+   stil.css — Kod Akademi Blog Sayfası
+   Bu dosya: semantik-html-ornegi.html ile birlikte kullanılır
+═══════════════════════════════════════════════════════════ */
+
+
+/* ─── GENEL SIFIRLAMA & TİPOGRAFİ ─────────────────────── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #222;
+  background: #fafaf8;
+}
+
+
+/* ─── HEADER ────────────────────────────────────────────── */
+
+header {
+  background: #1a1a2e;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+
+/* ─── NAV ───────────────────────────────────────────────── */
+
+nav a {
+  color: #a0c4ff;
+  text-decoration: none;
+  margin-left: 24px;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: white;
+}
+
+
+/* ─── SAYFA DÜZENİ (2 sütun: main + aside) ─────────────── */
+
+.sayfa-duzeni {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 40px;
+}
+
+
+/* ─── MAIN ──────────────────────────────────────────────── */
+
+main {
+  min-width: 0; /* grid taşmasını önler */
+}
+
+
+/* ─── SECTION ───────────────────────────────────────────── */
+
+section {
+  margin-bottom: 48px;
+}
+
+section h2 {
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+
+/* ─── ARTICLE ───────────────────────────────────────────── */
+
+article {
+  background: white;
+  border: 1px solid #e8e8e4;
+  border-radius: 4px;
+  padding: 24px 28px;
+  margin-bottom: 16px;
+}
+
+article h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: #1a1a2e;
+}
+
+.yazar-bilgi {
+  font-family: sans-serif;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+article p {
+  color: #444;
+}
+
+.devamini-oku {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2563eb;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.devamini-oku:hover {
+  text-decoration: underline;
+}
+
+
+/* ─── ASIDE ─────────────────────────────────────────────── */
+
+aside {
+  padding-top: 4px;
+}
+
+.yan-kart {
+  background: white;
+  border: 1px solid #e8e8e4;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.yan-kart h3 {
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 14px;
+}
+
+.yan-kart ul {
+  list-style: none;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.yan-kart ul li {
+  padding: 5px 0;
+  border-bottom: 1px solid #f0f0ec;
+  color: #444;
+}
+
+.yan-kart ul li:last-child {
+  border-bottom: none;
+}
+
+.yan-kart ul a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.yan-kart ul a:hover {
+  text-decoration: underline;
+}
+
+
+/* ─── ETİKETLER (aside içi) ─────────────────────────────── */
+
+.etiket-listesi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.etiket {
+  background: #f0f4ff;
+  color: #2563eb;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+
+/* ─── FOOTER ────────────────────────────────────────────── */
+
+footer {
+  background: #1a1a2e;
+  color: #aaa;
+  text-align: center;
+  padding: 28px 24px;
+  font-family: sans-serif;
+  font-size: 13px;
+}
+
+footer nav {
+  margin-top: 10px;
+}
+
+footer nav a {
+  color: #6b8cff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 13px;
+}
+
+footer nav a:hover {
+  color: white;
+}

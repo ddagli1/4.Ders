@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <!-- ─── META ETİKETLER ─────────────────────────────────────── -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tarayıcı sekmesi + Google'da görünen başlık (50-60 karakter) -->
+  <title>Python ile Web Geliştirme | Kod Akademi</title>
+
+  <!-- Google'da başlığın altında çıkan açıklama (150-160 karakter) -->
+  <meta name="description"
+        content="Flask ve Django ile sıfırdan web uygulaması geliştirmeyi öğren. Adım adım Python backend dersleri ve gerçek projeler.">
+
+  <!-- Arama motoruna: bu sayfayı tara ve bağlantıları takip et -->
+  <meta name="robots" content="index, follow">
+
+  <!-- Sosyal medyada paylaşılınca görünen kart (Open Graph) -->
+  <meta property="og:title"       content="Python ile Web Geliştirme">
+  <meta property="og:description" content="Sıfırdan Flask öğren, gerçek projeler yap.">
+  <meta property="og:image"       content="https://orneksite.com/onizleme.jpg">
+
+  <!-- ─── CSS DOSYASI BAĞLANTISI ───────────────────────────── -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ─────────────────────────────────────────────────
+       HEADER: Logo + ana navigasyon
+       <header> → sayfanın başlık alanı
+       <nav>    → navigasyon bağlantıları
+  ───────────────────────────────────────────────────── -->
+  <header>
+    <h1>Kod Akademi</h1>
+
+    <nav>
+      <a href="/">Ana Sayfa</a>
+      <a href="/dersler">Dersler</a>
+      <a href="/projeler">Projeler</a>
+      <a href="/iletisim">İletişim</a>
+    </nav>
+  </header>
+
+
+  <!-- ─────────────────────────────────────────────────
+       SAYFA DÜZENİ: İki sütun — sol main, sağ aside
+  ───────────────────────────────────────────────────── -->
+  <div class="sayfa-duzeni">
+
+    <!-- ───────────────────────────────────────────────
+         MAIN: Sayfanın ANA içeriği
+         Bir sayfada yalnızca 1 kez kullanılır.
+         Header, nav ve footer içine yazılmaz.
+    ─────────────────────────────────────────────────── -->
+    <main>
+
+      <!-- SECTION 1: Birbiriyle ilgili içerikleri gruplar -->
+      <section>
+        <h2>Son Yazılar</h2>
+
+        <!-- ARTICLE: Bağımsız, kendi başına anlamlı içerik.
+             Blog yazısı, haber, ürün kartı için kullanılır. -->
+        <article>
+          <h3>Python ile Web Geliştirme</h3>
+          <p class="yazar-bilgi">Yazar: Ali Veli &nbsp;·&nbsp; 12 Ocak 2025</p>
+          <p>
+            Flask ve Django ile modern web uygulamaları geliştirmeye başlamak
+            sandığından çok daha kolay. Bu yazıda ilk Flask uygulamanı
+            adım adım birlikte kuruyoruz.
+          </p>
+          <a class="devamini-oku" href="/python-flask">Devamını oku →</a>
+        </article>
+
+        <article>
+          <h3>HTML Semantik Yapısı Neden Önemli?</h3>
+          <p class="yazar-bilgi">Yazar: Ayşe Kaya &nbsp;·&nbsp; 8 Ocak 2025</p>
+          <p>
+            Doğru etiket seçimi yalnızca kod temizliği için değil; SEO,
+            erişilebilirlik ve uzun vadeli bakım kolaylığı için de kritiktir.
+            &lt;div&gt; çorbası olmadan yazmayı öğren.
+          </p>
+          <a class="devamini-oku" href="/semantik-html">Devamını oku →</a>
+        </article>
+
+        <article>
+          <h3>Git & GitHub: Başlangıç Rehberi</h3>
+          <p class="yazar-bilgi">Yazar: Mehmet Demir &nbsp;·&nbsp; 3 Ocak 2025</p>
+          <p>
+            Her geliştirici versiyon kontrolünü bilmek zorunda. Commit,
+            branch ve pull request kavramlarını gerçek bir projeyle
+            pekiştiriyoruz.
+          </p>
+          <a class="devamini-oku" href="/git-rehber">Devamını oku →</a>
+        </article>
+      </section>
+
+      <!-- SECTION 2: Farklı tematik grup -->
+      <section>
+        <h2>Popüler Dersler</h2>
+
+        <article>
+          <h3>CSS Flexbox & Grid Tam Rehberi</h3>
+          <p class="yazar-bilgi">Yazar: Zeynep Arslan &nbsp;·&nbsp; 28 Aralık 2024</p>
+          <p>
+            Modern web düzeni için Flexbox ve Grid'i tek bir yazıda
+            öğren. Gerçek düzen örnekleri ve sık yapılan hatalar dahil.
+          </p>
+          <a class="devamini-oku" href="/css-layout">Devamını oku →</a>
+        </article>
+      </section>
+
+    </main><!-- /main -->
+
+
+    <!-- ───────────────────────────────────────────────
+         ASIDE: Yan içerik — ana konuyla dolaylı ilişkili.
+         Reklam, notlar, etiketler, "diğer yazılar" için.
+    ─────────────────────────────────────────────────── -->
+    <aside>
+
+      <div class="yan-kart">
+        <h3>Konular</h3>
+        <div class="etiket-listesi">
+          <span class="etiket">Python</span>
+          <span class="etiket">Flask</span>
+          <span class="etiket">HTML</span>
+          <span class="etiket">CSS</span>
+          <span class="etiket">Git</span>
+          <span class="etiket">API</span>
+          <span class="etiket">Veritabanı</span>
+        </div>
+      </div>
+
+      <div class="yan-kart">
+        <h3>Yazarlar</h3>
+        <ul>
+          <li>Ali Veli</li>
+          <li>Ayşe Kaya</li>
+          <li>Mehmet Demir</li>
+          <li>Zeynep Arslan</li>
+        </ul>
+      </div>
+
+      <div class="yan-kart">
+        <h3>Hızlı Linkler</h3>
+        <ul>
+          <li><a href="/baslangic">Nasıl başlarım?</a></li>
+          <li><a href="/dersler">Tüm dersler</a></li>
+          <li><a href="/projeler">Örnek projeler</a></li>
+          <li><a href="/discord">Discord topluluğu</a></li>
+        </ul>
+      </div>
+
+    </aside><!-- /aside -->
+
+  </div><!-- /sayfa-duzeni -->
+
+
+  <!-- ─────────────────────────────────────────────────
+       FOOTER: Sayfa altbilgisi
+       Telif hakkı, ikincil navigasyon, yasal linkler
+  ───────────────────────────────────────────────────── -->
+  <footer>
+    <p>© 2025 Kod Akademi. Tüm hakları saklıdır.</p>
+
+    <nav>
+      <a href="/gizlilik">Gizlilik Politikası</a>
+      <a href="/kvkk">KVKK</a>
+      <a href="/iletisim">İletişim</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
